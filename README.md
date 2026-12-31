@@ -15,11 +15,7 @@ I enjoy building practical tools that make technology more useful, accessible, a
 - **Gaming technology** — Exploring how AI can improve the player experience.
 - **Self-hosted systems** — Building reliable, privacy-conscious personal infrastructure.
 
-### Open source
-
-I value useful contributions, clear documentation, and reproducible tests.
-
 ---
 
-*Learn by building. Improve by sharing.*
+**NO BRAIN NO PAIN JUST ALL IN AI GOGOGO**
 
